@@ -16,7 +16,7 @@ crate-type = ["lib", "cdylib", "staticlib"]
 
 [dependencies]
 aerolog-core = { path = "../aerolog-core", version = "0.1.0" }
-uniffi = { version = "0.32", features = ["cli"] }
+uniffi = { version = "0.33", features = ["cli"] }
 thiserror = { workspace = true }
 
 [dev-dependencies]
